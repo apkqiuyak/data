@@ -1,36 +1,120 @@
 {
   "excludedSkins": {
-    "106": [11, 20],
-    "108": [12],
-    "109": [15],
-    "111": [10, 13, 15, 19, 20, 22],
-    "112": [15],
-    "130": [11],
-    "132": [10, 13, 15],
-    "136": [9, 13],
-    "137": [6],
-    "141": [20, 11],
-    "142": [14],
-    "150": [13, 15, 16],
-    "152": [17],
-    "156": [11],
-    "159": [5],
-    "167": [11],
-    "171": [8],
-    "174": [8],
-    "190": [16],
-    "199": [8],
-    "501": [19, 20],
-    "520": [11, 16],
-    "524": [14, 17],
-    "528": [9],
-    "536": [12],
-    "538": [6],
-    "543": [9],
-    "545": [7, 8],
-    "548": [5],
-    "598": [2],
-    "599": [1, 3]
+    "106": [
+      11,
+      20
+    ],
+    "108": [
+      12
+    ],
+    "109": [
+      15
+    ],
+    "111": [
+      10,
+      13,
+      15,
+      19,
+      20,
+      22
+    ],
+    "112": [
+      15
+    ],
+    "130": [
+      11
+    ],
+    "132": [
+      10,
+      13,
+      15
+    ],
+    "136": [
+      9,
+      13,
+      15
+    ],
+    "137": [
+      6
+    ],
+    "141": [
+      20,
+      11
+    ],
+    "142": [
+      14
+    ],
+    "150": [
+      13,
+      15,
+      16
+    ],
+    "152": [
+      17
+    ],
+    "156": [
+      11
+    ],
+    "159": [
+      5
+    ],
+    "167": [
+      11
+    ],
+    "171": [
+      8
+    ],
+    "174": [
+      8
+    ],
+    "190": [
+      16
+    ],
+    "199": [
+      8
+    ],
+    "501": [
+      19,
+      20
+    ],
+    "520": [
+      11,
+      16
+    ],
+    "524": [
+      14,
+      17
+    ],
+    "528": [
+      9
+    ],
+    "536": [
+      12
+    ],
+    "538": [
+      6
+    ],
+    "542": [
+      11
+    ],
+    "543": [
+      9
+    ],
+    "545": [
+      7,
+      8
+    ],
+    "548": [
+      5
+    ],
+    "598": [
+      2,
+      4
+    ],
+    "599": [
+      1,
+      3
+    ]
   },
   "killOptions": [
     {
@@ -101,14 +185,10 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305972head.jpg"
     },
     {
-      "name": "BoBao 65",
-      "killMode": 65,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao65.png"
-    },
-    {
-      "name": "BoBao 68",
-      "killMode": 68,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao68.png"
+      "name": "Bolt Baron Veldora Tempest",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao70.png",
+      "killMode": 70,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305984head.jpg"
     },
     {
       "name": "Butterfly Bình Minh Tận Thế",
@@ -133,6 +213,12 @@
       "killMode": 29,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao29.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052414head.jpg"
+    },
+    {
+      "name": "Capheny  ECHO",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao68.png",
+      "killMode": 68,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052417head.jpg"
     },
     {
       "name": "Cresh Eren Jeager",
@@ -181,7 +267,8 @@
     {
       "name": "Gildur Jiji",
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao67.png",
-      "killMode": 67
+      "killMode": 67,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010812head.jpg"
     },
     {
       "name": "Grakk Thần Ẩm Thực",
@@ -248,6 +335,13 @@
       "killMode": 23,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao23.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3051015head.jpg"
+    },
+    {
+      "name": "Maloch Bách Tướng Ma Nhân",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao65.png",
+      "killMode": 65,
+      "heroId": 123,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3012313head.jpg"
     },
     {
       "name": "Maloch Đấu Sĩ Đoạt Thẻ",
@@ -356,6 +450,12 @@
       "killMode": 42,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao42.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301748head.jpg"
+    },
+    {
+      "name": "Tachi  Benimaru",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao71.png",
+      "killMode": 71,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3054211head.jpg"
     },
     {
       "name": "Tel'Annas Lân Quang Thánh Điệu",
@@ -538,6 +638,13 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305982head.jpg"
     },
     {
+      "name": "Bolt Baron  Veldora Tempest",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59804.png",
+      "skinId": 86,
+      "heroId": 598,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305984head.jpg"
+    },
+    {
       "name": "Butterfly Bình Minh Tận Thế",
       "skinId": 33,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/11620.png",
@@ -556,18 +663,6 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011616head.jpg"
     },
     {
-      "name": "Capheny (Skin 7)",
-      "skinId": 7,
-      "heroId": 524,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52407.png"
-    },
-    {
-      "name": "Capheny (Skin 17)",
-      "skinId": 17,
-      "heroId": 524,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52417.png"
-    },
-    {
       "name": "Capheny Bugcat Assemble",
       "skinId": 49,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52415.png",
@@ -578,6 +673,13 @@
       "skinId": 27,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52414.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052414head.jpg"
+    },
+    {
+      "name": "Capheny  ECHO",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52417.png",
+      "skinId": 92,
+      "heroId": 524,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052417head.jpg"
     },
     {
       "name": "Cresh Eren Jeager",
@@ -610,10 +712,11 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3015217head.jpg"
     },
     {
-      "name": "Edras (Skin 1)",
-      "skinId": 1,
+      "name": "Edras Xích Hỏa Huyền Sương",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59501.png",
+      "skinId": 93,
       "heroId": 595,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59501.png"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305951head.jpg"
     },
     {
       "name": "Eland'orr Mộng Giới Thần Chủ",
@@ -641,9 +744,10 @@
     },
     {
       "name": "Gildur Jiji",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/10812.png",
       "skinId": 12,
       "heroId": 108,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/10812.png"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010812head.jpg"
     },
     {
       "name": "Hayate Siêu Đạo Chích Kid",
@@ -668,6 +772,13 @@
       "skinId": 24,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/13613.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3013613head.jpg"
+    },
+    {
+      "name": "Ilumia  Shuna",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/13615.png",
+      "skinId": 88,
+      "heroId": 136,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3013615head.jpg"
     },
     {
       "name": "Krixi Kimono",
@@ -748,6 +859,13 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3015013head.jpg"
     },
     {
+      "name": "Nakroth  Thiên Lãng Thủy Thần",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/15018.png",
+      "skinId": 95,
+      "heroId": 150,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3015018head.jpg"
+    },
+    {
       "name": "Nakroth Thứ Nguyên Vệ Thần",
       "skinId": 52,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/15009.png",
@@ -820,6 +938,13 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301748head.jpg"
     },
     {
+      "name": "Tachi  Benimaru",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54211.png",
+      "skinId": 87,
+      "heroId": 542,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3054211head.jpg"
+    },
+    {
       "name": "Tel'Annas Kỷ Nguyên Hổ Phách",
       "skinId": 38,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/50120.png",
@@ -880,10 +1005,11 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010915head.jpg"
     },
     {
-      "name": "Veres (Skin 16)",
-      "skinId": 16,
+      "name": "Veres ECHO",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52016.png",
+      "skinId": 90,
       "heroId": 520,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/52016.png"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052016head.jpg"
     },
     {
       "name": "Veres Lưu Ly Long Mẫu",
@@ -892,16 +1018,11 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3052011head.jpg"
     },
     {
-      "name": "Violet (Skin 18)",
-      "skinId": 18,
+      "name": "Violet ECHO",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/11122.png",
+      "skinId": 89,
       "heroId": 111,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/11118.png"
-    },
-    {
-      "name": "Violet (Skin 22)",
-      "skinId": 22,
-      "heroId": 111,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/11122.png"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011122head.jpg"
     },
     {
       "name": "Violet Nobara Kugisaki",
@@ -940,10 +1061,11 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011215head.jpg"
     },
     {
-      "name": "Yue (Skin 8)",
-      "skinId": 8,
+      "name": "Yue ECHO",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54508.png",
+      "skinId": 91,
       "heroId": 545,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54508.png"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305458head.jpg"
     },
     {
       "name": "Yue Hỗn Độn Thần Ma",
