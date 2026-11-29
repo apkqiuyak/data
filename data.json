@@ -749,6 +749,13 @@
       "heroId": 108,
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010812head.jpg"
     },
+        {
+      "name": "Goverra Swampseer",
+      "data": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305962head.jpg",
+      "skinId": 78,
+      "heroId": 596,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305962head.jpg"
+    },
     {
       "name": "Hayate Siêu Đạo Chích Kid",
       "skinId": 46,
@@ -983,7 +990,7 @@
     {
       "name": "Tamyn Thần Ký",
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
-      "skinId": 78,
+      "skinId": 82,
       "heroId": 593,
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
     },
