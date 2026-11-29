@@ -980,6 +980,12 @@
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/19016.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3019016head.jpg"
     },
+        {
+      "name": "Tamyn Thần Ký",
+      "skinId": 83,
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
+    },
     {
       "name": "Valhein Mã Hành Vạn Lý",
       "skinId": 68,
@@ -1683,6 +1689,12 @@
       "subtitle": "Lính Chủ Đề Động Cơ",
       "minionId": 93005,
       "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/turbo.png"
+    },
+        {
+      "name": "Jura Tempest",
+      "subtitle": "Lính Chủ Đề Động Cơ",
+      "minionId": 93006,
+      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/juratempest.png"
     }
   ]
 }
