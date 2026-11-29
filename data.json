@@ -799,6 +799,13 @@
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/10620.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010620head.jpg"
     },
+        {
+      "name": "Krixi  Cổ hoàng tiên linh",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/10622.png",
+      "skinId": 94,
+      "heroId": 593,
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010622head.jpg"
+    },
     {
       "name": "Lauriel Mã Đằng Cứu Thế",
       "skinId": 65,
@@ -986,13 +993,6 @@
       "skinId": 75,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/19016.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3019016head.jpg"
-    },
-    {
-      "name": "Tamyn Thần Ký",
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
-      "skinId": 94,
-      "heroId": 593,
-      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
     },
     {
       "name": "Valhein Mã Hành Vạn Lý",
