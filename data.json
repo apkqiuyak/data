@@ -749,9 +749,9 @@
       "heroId": 108,
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3010812head.jpg"
     },
-        {
+    {
       "name": "Goverra Swampseer",
-      "data": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305962head.jpg",
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59602.png",
       "skinId": 78,
       "heroId": 596,
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305962head.jpg"
@@ -990,7 +990,7 @@
     {
       "name": "Tamyn Thần Ký",
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
-      "skinId": 82,
+      "skinId": 94,
       "heroId": 593,
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
     },
