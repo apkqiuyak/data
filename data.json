@@ -1002,7 +1002,7 @@
     },
     {
       "name": "Tamyn Mã Vượt Thương Khung",
-      "skinId" 97,
+      "skinId": 97,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
     },
@@ -1072,7 +1072,7 @@
       "name": "Violet Cloud Heaven",
       "skinId": 98,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/11123.png",
-      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301123head.jpg"
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011123head.jpg"
     },
     {
       "name": "Yena Huyền Cửu Thiên",
