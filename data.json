@@ -541,13 +541,13 @@
     },
     {
       "name": "test1",
-      "skinId": 72,
+      "killMode": 72,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54507.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305457head.jpg"
     },
     {
       "name": "test2",
-      "skinId": 73,
+      "killMode": 73,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54507.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305457head.jpg"
     },
@@ -1070,7 +1070,7 @@
     },
     {
       "name": "Violet Cloud Heaven",
-      "killMode": 96,
+      "skinId": 96,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/11123.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301123head.jpg"
     },
