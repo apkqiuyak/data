@@ -528,6 +528,12 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301117head.jpg"
     },
     {
+      "name": "Violet Cloud Heaven",
+      "killMode": 73,
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao73.png",
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011123head.jpg"
+    },
+    {
       "name": "Yena Huyền Cửu Thiên",
       "killMode": 11,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao11.png",
@@ -538,18 +544,6 @@
       "killMode": 35,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao35.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3011215head.jpg"
-    },
-    {
-      "name": "test1",
-      "killMode": 69,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54507.png",
-      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305457head.jpg"
-    },
-    {
-      "name": "test2",
-      "killMode": 66,
-      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/54507.png",
-      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305457head.jpg"
     },
     {
       "name": "Yue Hỗn Độn Thần Ma",
@@ -1070,7 +1064,7 @@
     },
     {
       "name": "Violet Cloud Heaven",
-      "skinId": 97,
+      "skinId": 96,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/11123.png",
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301123head.jpg"
     },
