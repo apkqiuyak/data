@@ -1001,6 +1001,12 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/3019016head.jpg"
     },
     {
+      "name": "Tamyn Mã Vượt Thương Khung",
+      "skinId" 97,
+      "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/59301.png",
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/305931head.jpg"
+    },
+    {
       "name": "Valhein Mã Hành Vạn Lý",
       "skinId": 68,
       "data": "https://dl.ops.kgth.garenanow.com/TH/IconPic/13316.png",
