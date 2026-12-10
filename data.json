@@ -528,6 +528,12 @@
       "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301117head.jpg"
     },
     {
+      "name": "Violet Cloud Heaven",
+      "killMode": 28,
+      "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao28.png",
+      "skinIcon": "https://dl.ops.kgvn.garenanow.com/hok/VN/HeroHeadPath/301123head.jpg"
+    },
+    {
       "name": "Yena Huyền Cửu Thiên",
       "killMode": 11,
       "data": "https://dl.ops.kgth.garenanow.com/TH/BoBao/bobao11.png",
